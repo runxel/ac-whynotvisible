@@ -3,30 +3,39 @@
 title:
   de: "Warum sehe ich das nicht in Archicad?"
   en: "Why can't I see this in Archicad?"
+  fr: "Pourquoi je ne vois pas ça dans Archicad ?"
 subtitle:
   de: Wähle Element und Sicht – die wahrscheinlichsten Ursachen werden unten angezeigt.
   en: Pick an element and a view – the most likely causes will be shown below.
-what_label: { de: "Was?", en: "What?" }
-view_label: { de: "Sicht?", en: "View?" }
+  fr: "Choisissez un élément et une vue – les causes les plus probables s'affichent ci-dessous."
+what_label: { de: "Was?", en: "What?", fr: "Quoi ?" }
+view_label: { de: "Sicht?", en: "View?", fr: "Vue ?" }
 what_placeholder:
   de: "Elementtyp wählen oder tippen…"
   en: "Choose or type an element type…"
+  fr: "Choisir ou saisir un type d'élément…"
 view_placeholder:
   de: "Sicht wählen oder tippen…"
   en: "Choose or type a view…"
+  fr: "Choisir ou saisir une vue…"
 results_heading:
   de: "Mögliche Ursachen"
   en: "Possible causes"
+  fr: "Causes possibles"
 empty_hint:
   de: "Bitte eine Auswahl treffen"
   en: "Please select"
+  fr: "Veuillez faire une sélection"
 no_results:
   de: "Keine bekannten Ursachen für diese Kombination."
   en: "No known causes for this combination."
-toggle_aria: { de: "Liste öffnen", en: "Open list" }
+  fr: "Aucune cause connue pour cette combinaison."
+toggle_aria: { de: "Liste öffnen", en: "Open list", fr: "Ouvrir la liste" }
 madeby:
   de: "Erstellt von Lucas Becker."
   en: "Made by Lucas Becker."
+  fr: "Réalisé par Lucas Becker."
 thanks:
   de: "Danke für die Mithilfe an Frank Beister und Lukas Oelmüller – sowie an Mathias J. für die französische Übersetzung."
   en: "Many thanks for their contribution to Frank Beister and Lukas Oelmüller – and to Mathias J. for the French translation."
+  fr: "Merci à Frank Beister et Lukas Oelmüller pour leur contribution – ainsi qu'à Mathias J. pour la traduction française."

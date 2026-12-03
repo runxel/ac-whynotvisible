@@ -5,28 +5,28 @@
 # ------- #
 - id: 2d
   icon: view-2D.svg
-  label: { de: Grundriss (2D), en: Floor Plan (2D) }
+  label: { de: Grundriss (2D), en: Floor Plan (2D), fr: "Plan d'étage (2D)" }
 - id: 3d
   icon: view-3D.svg
-  label: { de: 3D, en: 3D }
+  label: { de: 3D, en: 3D, fr: "3D" }
 - id: section
   icon: view-section.svg
-  label: { de: Schnitt, en: Section }
+  label: { de: Schnitt, en: Section, fr: "Coupe" }
 - id: elevation
   icon: view-elevation.svg
-  label: { de: Ansicht, en: Elevation }
+  label: { de: Ansicht, en: Elevation, fr: "Façade" }
 - id: interior-elev
   icon: view-intelev.svg
-  label: { de: Innenansicht, en: Interior Elevation }
+  label: { de: Innenansicht, en: Interior Elevation, fr: "Élévation intérieure" }
 - id: detail
   icon: view-detail.svg
-  label: { de: Detail, en: Detail }
+  label: { de: Detail, en: Detail, fr: "Détail" }
 - id: worksheet
   icon: view-worksheet.svg
-  label: { de: Arbeitsblatt, en: Worksheet }
+  label: { de: Arbeitsblatt, en: Worksheet, fr: "Feuille de travail" }
 - id: layout
   icon: view-layout.svg
-  label: { de: Layout, en: Layout }
+  label: { de: Layout, en: Layout, fr: "Mise en page" }
 - id: export
   icon: view-export.svg
-  label: { de: Export (PDF/IFC/DWG usw.), en: Export (PDF/IFC/DWG etc.) }
+  label: { de: Export (PDF/IFC/DWG usw.), en: Export (PDF/IFC/DWG etc.), fr: "Export (PDF/IFC/DWG, etc.)" }

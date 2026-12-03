@@ -17,9 +17,11 @@
   title:
     de: Ebene ausgeblendet
     en: Layer hidden
+    fr: "Calque masqué"
   comment:
     de: Layout kann keine Ebenenkombinationen speichern, stattdessen am besten die Archicad-Ebene nutzen.
     en: Layouts can't have Layer Combinations assigned, use the Archicad-Layer instead.
+    fr: "Les mises en page ne peuvent pas enregistrer de combinaison de calques : utilisez plutôt le calque Archicad."
 
 - id: psd
   elements: ["*", "!fill", "!marker-wido", "!mesh"]
@@ -28,9 +30,11 @@
   title:
     de: Strukturdarstellung
     en: Partial Structure Display
+    fr: "Affichage partiel des structures"
   comment:
     de: Besonders Bemaßungen sind betroffen, da diese die fest einer Strukturdarstellung zugeordnet sind, welche später nicht geändert werden kann. Die Zuordnung bei Bauelementen bestimmt sich vor allem durch den Schichttyp bei Mehrschichten Bauteilen. Auch Objekte können auf die Strukturdarstellung reagieren, auch wenn das in der Praxis eher selten vorkommt.
     en: Dimensions are particularly affected, as they are permanently assigned to a Partial Structure Display that cannot be changed later. For construction elements, the assignment is primarily determined by the skin type in multi-layered components. Objects can also react to the partial structure display, although this is quite rare in practice.
+    fr: "Les cotations sont particulièrement concernées, car elles sont liées définitivement à un affichage partiel des structures qui ne peut plus être modifié ensuite. Pour les éléments de construction, l'affectation dépend surtout du type de couche dans les éléments composites. Les objets peuvent aussi réagir à l'affichage partiel des structures, même si c'est assez rare en pratique."
 
 - id: reno
   elements: "*"
@@ -39,9 +43,11 @@
   title:
     de: Umbau-Filter blendet das Element aus
     en: Renovation filter hides the element
+    fr: "Le filtre de rénovation masque l'élément"
   comment:
     de: "Aktuellen Umbau-Filter und den Umbau-Status des Elements (Bestand/Abbruch/Neu) prüfen; bei gehosteten Elementen auch den des Host-Elements (z.B. Fenster vs Wand). Auch gefährdet: Angepinnte Elemente, die so zwangsweise in nur einem bestimmten Umbau-Filter zu sehen sind."
     en: Check the Renovation Filter and the element's status (Existing/Demolished/New). Hosted elements inherit the reno status of their host (e.g. wall in that a window is inserted into). Also check if elements are pinned to a distinct reno filter.
+    fr: "Vérifier le filtre de rénovation actif et le statut de rénovation de l'élément (Existant/À démolir/Nouveau) ; pour les éléments hébergés, vérifier aussi celui de l'élément hôte (p. ex. fenêtre et mur). Autre piège : les éléments affichés uniquement dans un filtre de rénovation donné, qui ne sont alors visibles que dans ce filtre."
 
 - id: do
   elements: ["*", "!marker-wido"]
@@ -50,9 +56,11 @@
   title:
     de: Variante ausgeblendet
     en: Design Option hidden
+    fr: "Variante masquée"
   comment:
     de: Das Element ist einer ausgeblendeten Variante zugeordnet. Je Variantenset kann nur eine Variante sichtbar sein.
     en: The assigned Design Option is hidden. Only one DO can be visible from each group. The main model is always visible.
+    fr: "L'élément est affecté à une variante masquée. Une seule variante peut être visible par combinaison de variantes. Le modèle principal est toujours visible."
 
 - id: do-passive
   elements: ["*", "!marker-wido"]
@@ -61,9 +69,11 @@
   title:
     de: Passive Variante mit Einfärbung
     en: Design Option is inactive + faded environment
+    fr: "Variante inactive avec environnement estompé"
   comment:
     de: Element ist einer sichtbaren, aber nicht aktiven (Bleistiftsymbol) Variante zugeordnet, die Option "Passive Elemente einfärben" ist eingeschaltet, der Transparenz-Schieberegler jedoch maximal (ganz links).
     en: The element is assigned to a visible but inactive (pencil icon) Design Option, the "Fade Environment" option is turned on, but the transparency slider is at its maximum (all the way to the left).
+    fr: "L'élément est affecté à une variante visible mais non active (icône crayon), l'option « Estomper environnement » est activée, mais le curseur de transparence est au maximum (tout à gauche)."
 
 - id: wrong-story
   elements: [wall, column, slab, object]
@@ -72,9 +82,11 @@
   title:
     de: Element liegt auf einem anderen Geschoss
     en: Element is on a different story
+    fr: "L'élément se trouve sur un autre étage"
   comment:
     de: Grundrissdarstellung > „Auf Geschoss zeigen" in den Element-Einstellungen prüfen.
     en: Check "Show on Stories" in the element settings.
+    fr: "Vérifier Affichage en plan > « Afficher sur étages » dans les paramètres de l'élément."
 
 - id: section-depth
   elements: ["*", "!marker-wido"]
@@ -83,9 +95,11 @@
   title:
     de: Schnitt-/Ansichtstiefe begrenzt
     en: Section/elevation depth is limited
+    fr: "Profondeur de coupe/façade limitée"
   comment:
     de: Schnitt-Einstellungen → „Begrenzt"/Tiefe prüfen; das Element liegt evtl. hinter der Begrenzung.
     en: Section settings → check "Limited" depth; the element may lie behind the boundary.
+    fr: "Paramètres de coupe → vérifier la profondeur « Limitée » ; l'élément se trouve peut-être au-delà de la limite."
 
 - id: fpcp
   elements: [wall, column, object]
@@ -94,9 +108,11 @@
   title:
     de: Element über/unter der Grundriss-Schnittebene
     en: Element above/below the Floor Plan Cut Plane
+    fr: "Élément au-dessus/en dessous du plan de coupe du plan d'étage"
   comment:
     de: Dokument → Grundriss-Schnittebene anpassen. Sehr hohe/tiefe Elemente werden sonst nicht geschnitten.
     en: Document → Floor Plan Cut Plane. Very tall/low elements may not be cut otherwise.
+    fr: "Document → ajuster le plan de coupe du plan d'étage. Sinon, les éléments très hauts ou très bas ne sont pas coupés."
 
 - id: mvo-elementtype
   elements: ["window", "door", "opening", "railing", "stair"]
@@ -105,9 +121,11 @@
   title:
     de: Modellansichts-Optionen blenden den Elementtyp aus
     en: Model View Options hide this element type
+    fr: "Les options d'affichage du modèle masquent ce type d'élément"
   comment:
     de: Dokument → Modellansichts-Optionen prüfen.
     en: Check Document → Model View Options.
+    fr: "Vérifier Document → Options d'affichage du modèle."
 
 - id: mvo-elementtype-2d
   elements: "beam"
@@ -116,18 +134,21 @@
   title:
     de: Modellansichts-Optionen blenden den Elementtyp aus
     en: Model View Options hide this element type
+    fr: "Les options d'affichage du modèle masquent ce type d'élément"
   comment:
     de: Dokument → Modellansichts-Optionen prüfen (z.B. Schraffuren/Bemaßungen/Bauteile deaktiviert).
     en: Check Document → Model View Options (e.g. fills/dimensions/components turned off).
+    fr: "Vérifier Document → Options d'affichage du modèle (p. ex. hachures/cotations/composants désactivés)."
 
 - id: display-order
   elements: [fill, object]
   views: [2d]
   rating: 2
-  title: { de: Element wird von einer Füllung/anderem Element verdeckt, en: Element is covered by a fill/another element }
+  title: { de: Element wird von einer Füllung/anderem Element verdeckt, en: Element is covered by a fill/another element, fr: "Élément recouvert par une hachure/un autre élément" }
   comment:
     de: Darstellungsreihenfolge prüfen und Element in den Vordergrund bringen.
     en: Check display order and bring the element to front.
+    fr: "Vérifier l'ordre d'affichage et mettre l'élément au premier plan."
 
 - id: disabled-in-wido
   elements: [marker-wido]
@@ -136,9 +157,11 @@
   title:
     de: Marker deaktiviert
     en: Marker deactivated
+    fr: "Marque désactivée"
   comment:
     de: 'Der Marker ist in den Tür-/Fenstereinstellungen deaktiviert ("Kein Marker" ausgewählt.)'
     en: The marker is set to "No Marker" in the Door/Window settings.
+    fr: "La marque est désactivée dans les paramètres de la porte/fenêtre (« Pas de marque de porte/fenêtre » sélectionné)."
 
 - id: marker-disabled-in-reno
   elements: [marker-wido]
@@ -147,9 +170,11 @@
   title:
     de: In den Umbau-Filter-Optionen ausgeblendet (Nur Bestand oder Abbruch)
     en: Deactivated in Renovation Options (Existing and TBD only)
+    fr: "Masqué dans les options du filtre de rénovation (Existant ou À démolir uniquement)"
   comment:
     de: Die sog. Bemaßungsmarker von (Dach-)Fenstern und Türen können über den Umbau-Filter ausgeblendet werden. Das ist vor allem bei Abbruchelementen sinnvoll.
     en: The markers of Windows and Doors can be hidden in the Renovation Filter.
+    fr: "Les marques des fenêtres (de toit) et des portes peuvent être masquées via le filtre de rénovation. C'est surtout utile pour les éléments à démolir."
 
 - id: objects-hidden-in-reno
   elements: object
@@ -158,9 +183,11 @@
   title:
     de: In den Umbau-Filter-Optionen ausgeblendet (Nur Abbruch)
     en: Hidden in the Renovation Filter (TBD only)
+    fr: "Masqué dans les options du filtre de rénovation (À démolir uniquement)"
   comment:
     de: 'Speziell für Abbruchobjekte kann eine Ausblendung innerhalb des Filterdialogs vorgenommen werden, sodass zwar Abbruchelemente sichtbar sind, Elemente im Sinne des Archicadtyps "Objekt" jedoch nicht.'
     en: 'There is a special option inside the Reno Filter for TBD elements of the Archicad type "object". These can be hidden.'
+    fr: "Pour les objets à démolir en particulier, le dialogue du filtre permet de les masquer : les éléments à démolir restent visibles, mais pas ceux du type Archicad « Objet »."
 
 - id: mvo-widoop-hidden
   elements: [window, door, opening]
@@ -169,9 +196,11 @@
   title:
     de: In Modelldarstellung ausgeblendet
     en: Hidden in MVO
+    fr: "Masqué dans les options d'affichage du modèle"
   comment:
     de: In der Modelldarstellung können Fenster, Türen und Öffnungen wahlweise nur als Öffnung oder im Grundriss sogar gleich ganz ausgeblendet werden (sprich inkl. "Verschließen" der Öffnung).
     en: Doors, Windows, and Openings can be hidden by the Model View Options, so that even the opening itself does not exist and the Wall appears closed.
+    fr: "Dans les options d'affichage du modèle, les fenêtres, portes et ouvertures peuvent être affichées uniquement comme ouverture, voire, en plan, être complètement masquées (le mur apparaît alors fermé)."
 
 - id: mvo-stairs-rails-cw
   elements: [stair, railing, cw]
@@ -180,9 +209,11 @@
   title:
     de: Modelldarstellung detaillierte Optionen
     en: Detailed MVO
+    fr: "Options détaillées d'affichage du modèle"
   comment:
     de: Die hierarchischen Tools (Fassaden, Treppen, Geländer) haben in der MVO eigene, sehr detaillierte Einstellungen, die sich insbesondere auf die Teilkomponenten und deren Sichtbarkeit auswirken können. Bei Treppen ist zusätzlich im Grundriss die Darstellung zwischen der normalen symbolischen Darstellung, und einer Deckenspiegel-Anzeige zu unterscheiden.
     en: The hierarchical tools (Curtain Walls, Stairs, Railings) have their own highly detailed settings in the MVO, which can specifically affect the sub-components and their visibility. For Stairs, a distinction must also be made in the floor plan between the normal symbolic representation and a reflected ceiling plan display.
+    fr: "Les outils hiérarchiques (murs-rideaux, escaliers, garde-corps) ont dans les options d'affichage du modèle leurs propres réglages, très détaillés, qui peuvent notamment agir sur les sous-composants et leur visibilité. Pour les escaliers, il faut en outre distinguer en plan l'affichage symbolique normal et l'affichage en plan de plafond réfléchi."
 
 - id: 3d-filter
   elements: ["*", "!fill", "!marker-change", "!marker-wido"]
@@ -191,9 +222,11 @@
   title:
     de: Elemente in 3D filtern und schneiden
     en: Filter and Cut Elements in 3D
+    fr: "Filtrer et couper les éléments en 3D"
   comment:
     de: 'Über den Menübefehl "Elemente in 3D filtern und schneiden" kann die Ansicht im 3D auf bestimmte Geschosse und/oder auf bestimmte Elementtypen reduziert werden. Es gibt keinen Hinweis darauf, dass eine Filterung stattfindet. In der Standardeinstellung von Archicad werden so z.B. Räume grundsätzlich nicht angezeigt. Die Auswahl eines eigentlich gefilterten Elements im Grundriss mit der anschl. Anzeige durch den Shortcut `ctrl +  3` zeigt diese dann jedoch trotzdem an. Diese Einstellung wird in Ausschnitten mitgespeichert.'
     en: 'With the command "Filter and Cut Elements in 3D" the view can be limited to a certain story or story range as well to certain element types. There is no visible way to determine if this filter is active. In the default setting Zones are not visible in 3D. This setting is saved with the view.'
+    fr: "La commande « Filtrer et couper les éléments en 3D » permet de limiter l'affichage 3D à certains étages et/ou à certains types d'éléments. Rien n'indique qu'un filtre est actif. Avec les réglages par défaut d'Archicad, les zones, par exemple, ne sont jamais affichées. Pourtant, sélectionner en plan un élément normalement filtré puis l'afficher avec le raccourci `Ctrl + 3` le montre quand même. Ce réglage est enregistré avec les vues."
 
 - id: marching-ants
   elements: ["*", "!fill", "!marker-change", "!marker-wido"]
@@ -202,9 +235,11 @@
   title:
     de: Markierungsrahmen aktiv
     en: Active Marquee
+    fr: "Rectangle de sélection actif"
   comment: 
     de: 'Der Markierungsrahmen war beim Wechsel ins 3D aktiv, und begrenzt so das Angezeigte. Diese Einstellung wird in Ausschnitten mitgespeichert. Im Dialog "Elemente in 3D filtern und schneiden" kann zwischen positiver ("nur innerhalb") und negativer ("nur außerhalb") Darstellung gewechselt, sowie die Schnittfunktion auch deaktiviert werden.'
     en: 'There is an active marquee which cuts the 3D view. This option can be deactivated in the "Filter and Cut Elements in 3D" dialog, as well as switched from "show inside" to "show outside".'
+    fr: "Un rectangle de sélection était actif lors du passage en 3D et limite ce qui est affiché. Ce réglage est enregistré avec les vues. Le dialogue « Filtrer et couper les éléments en 3D » permet de basculer entre l'affichage positif (« uniquement à l'intérieur ») et négatif (« uniquement à l'extérieur »), ou de désactiver la découpe."
 
 - id: 3d-cut
   elements: ["*", "!fill", "!marker-change", "!marker-wido"]
@@ -213,9 +248,11 @@
   title:
     de: 3D-Schnitt aktiv
     en: Active 3D Cut
+    fr: "Coupe 3D active"
   comment:
     de: Im 3D-Fenster ist ein 3D-Schnitt aktiv und begrenzt so das Angezeigte. Die Schnittebenen (dargestellt in Lila) können ausgeblendet werden, sodass der einzige Hinweis darauf ein am oberen Bildschirmrand befindliches Augensymbol ist.
     en: A 3D cutaway is active in the 3D window, limiting what is displayed. The cutting planes (shown in purple) can be hidden, so the only indication of an active 3D cut might be an eye icon located at the top of the screen.
+    fr: "Une coupe 3D est active dans la fenêtre 3D et limite ce qui est affiché. Les plans de coupe (affichés en violet) peuvent être masqués ; le seul indice est alors une icône en forme d'œil en haut de l'écran."
 
 - id: elemsett-plan
   elements: ["*", "!fill", "!marker-change", "!marker-wido"]
@@ -224,9 +261,11 @@
   title:
     de: Grundriss-Darstellung des Elements
     en: Floor plan display (element settings)
+    fr: "Affichage en plan de l'élément"
   comment:
     de: Grundriss-Darstellung als Teil der Elementeinstellungen überprüfen. Eventuell in Verbindung mit den Einstellungen der aktuellen Grundriss-Schnittebene.
     en: Check the floor plan display settings of the element, possible in conjunction with the settings of the FPCP.
+    fr: "Vérifier l'affichage en plan dans les paramètres de l'élément, éventuellement en lien avec les réglages du plan de coupe du plan d'étage actuel."
 
 - id: issue
   elements: ["*", "!fill", "!marker-change", "!marker-wido"]
@@ -235,9 +274,11 @@
   title:
     de: Teil eines Issues
     en: Part of an Issue
+    fr: "Fait partie d'un sujet"
   comment:
     de: 'Das Element ist Teil eines Issues, und in diesem Issue als "neu" gekennzeichnet. Das Issue selbst ist ausgeblendet.'
     en: 'The element is part of an issue, in which it is marked as "new". The issue itself is hidden.'
+    fr: "L'élément fait partie d'un sujet dans lequel il est marqué comme « nouveau ». Le sujet lui-même est masqué."
   
 - id: scale
   elements: object
@@ -246,9 +287,11 @@
   title:
     de: Maßstab
     en: Scale
+    fr: "Échelle"
   comment:
     de: Objekte können auf den Maßstab reagieren. Somit ist es möglich, dass in bestimmten Maßstäben Teile oder gar das gesamte Objekt nicht angezeigt werden.
     en: Objects can react to the current scale. It is possible that for some scales parts of the object or the whole object are not displayed.
+    fr: "Les objets peuvent réagir à l'échelle. Certaines parties de l'objet, voire l'objet entier, peuvent donc ne pas s'afficher à certaines échelles."
 
 - id: hotlink-part
   elements: "*"
@@ -257,9 +300,11 @@
   title:
     de: Bestandteil eines Hotlinks
     en: Part of a Hotlink
+    fr: "Fait partie d'un module lié"
   comment:
     de: Das Element ist Teiles eines Hotlinks, welcher noch nicht aktualisiert worden ist.
     en: The element is part of an hotlink that hasn't been updated yet.
+    fr: "L'élément fait partie d'un module lié qui n'a pas encore été mis à jour."
 
 - id: interior-elev-special
   elements: wall
@@ -268,9 +313,11 @@
   title:
     de: Innenansichtsoption 'Umgebenen Bereich hinzufügen'
     en: Interior Elevation setting 'Add Bounded Areas'
+    fr: "Option d'élévation intérieure « Ajouter surfaces délimitées »"
   comment:
     de: 'Innenansichten verfügen im Einstellungsdialog über eine besondere Funktion mit dem wenig deskriptiven Namen "Umgebenen Bereich hinzufügen". Ist dieser aktiv, werden bestimmte Wände ausgeblendet; das passiert jedoch teils erratisch.'
     en: 'Interior Elevations have an ominous checkbox called "Add Bounded Areas" (only available before placing). When active walls are hidden. It is not entirely clear on what basis.'
+    fr: "Les élévations intérieures ont dans leur dialogue de paramètres une fonction particulière au nom peu parlant : « Ajouter surfaces délimitées » (disponible uniquement avant le placement). Lorsqu'elle est active, certains murs sont masqués, de façon parfois erratique."
   link:
     https://help.graphisoft.com/AC/29/GER/index.htm?rhcsh=1&rhnewwnd=0#t=_AC29_Help%2F150_UserInterfaceToolSettings%2F150_UserInterfaceToolSettings-34.htm#CSH_2208
 
@@ -281,9 +328,11 @@
   title:
     de: Änderungswolke vergangener Ausgaben
     en: Change Markers of past Transmittals
+    fr: "Marques de changement des éditions précédentes"
   comment:
     de: Bei der Ausgabenerstellung steuert eine Checkbox, was mit den Änderungswolken der vergangenen Ausgabe geschehen soll.
     en: Use the checkbox when generating a new transmittal to determine the 
+    fr: "Lors de la création d'une édition, une case à cocher détermine ce qu'il advient des marques de changement de l'édition précédente."
 
 - id: teamwork
   elements: "*"
@@ -292,9 +341,11 @@
   title:
     de: Teamwork nicht synchron
     en: Teamwork not synched
+    fr: "Teamwork non synchronisé"
   comment:
     de: '"Senden und Empfangen" auf beiden Seiten durchführen. Auch das Verlassen des Projekts und das Löschen der lokalen Teamwork-Daten kann helfen, fehlerhafte Synchronisationen zu vermeiden.'
     en: 'Perform "Send & Receive" at all parties. Leaving the project entirely, then deleting local TW storage before rejoining can help in more severe cases.'
+    fr: "Effectuer « Envoyer et recevoir » de chaque côté. Quitter le projet et supprimer les données Teamwork locales avant de le rejoindre peut aussi aider en cas de synchronisation défaillante."
   
 - id: view-order
   elements: "*"
@@ -303,9 +354,11 @@
   title:
     de: Darstellungsreihenfolge
     en: View Order
+    fr: "Ordre d'affichage"
   comment:
     de: 'Elemente können über die Darstellungsreihenfolge vollkommen durch andere Elemente verdeckt werden. Die Darstellungsreihenfolge kann auch global über einen Menübefehl "Voreingestellte Reihenfolge wiederherstellen" zurückgesetzt werden.'
     en: 'Elements can be completely concealed by other elements depending on their respective display order. The display order can also be reset globally using a "Restore default view order" menu command.'
+    fr: "Selon l'ordre d'affichage, des éléments peuvent être entièrement recouverts par d'autres. L'ordre d'affichage peut aussi être réinitialisé globalement via la commande « Ordre par défaut »."
   
 - id: empty-fill
   elements: [fill]
@@ -314,9 +367,11 @@
   title:
     de: Leere Schraffur
     en: Empty Fill
+    fr: "Hachure vide"
   comment:
     de: In bestimmten Konstellationen (z.B. Stift entspricht dem Zeichenhintergrund und keine Kontur) kann es dazu kommen, dass eine Schraffur unsichtbar wird.
     en: In certain configurations (e.g. the pen matches the drawing background and there is no outline), a fill may become invisible.
+    fr: "Dans certaines configurations (p. ex. stylo identique au fond du dessin et pas de contour), une hachure peut devenir invisible."
 
 - id: section-depth-zero
   elements: ["*", "!fill", "!marker-change", "!marker-wido"]
@@ -325,9 +380,11 @@
   title:
     de: Schnittiefe oder -höhe
     en: Section depth/-height
+    fr: "Profondeur ou hauteur de coupe"
   comment:
     de: Die Tiefe oder Höhe eines Schnitts / einer Ansicht ist nicht groß genug.
     en: The depth or height of a Section / Elevation is not large enough.
+    fr: "La profondeur ou la hauteur de la coupe/façade est insuffisante."
 
 - id: ifc-model
   elements: ["*", "!fill", "!marker-change", "!marker-wido"]
@@ -336,9 +393,11 @@
   title:
     de: Im IFC-Übersetzer nicht eingestellt
     en: Not set in the IFC translator
+    fr: "Non défini dans le traducteur IFC"
   comment:
     de: Abschnitt Modellfilter überprüfen.
     en: Check model filter in IFC settings.
+    fr: "Vérifier la section Filtre modèle du traducteur IFC."
 
 - id: story
   elements: ["*", "!fill", "!marker-change", "!marker-wido"]
@@ -347,9 +406,11 @@
   title:
     de: Geschosszuordnung
     en: Wrong Story assigned
+    fr: "Mauvais étage affecté"
   comment:
     de: Beim Platzieren oder Copy & Paste in anderem Geschoss platziert oder Geschossdarstellung passt nicht, Nachricht dazu kann mit der Checkbox verborgen werden (diese kann über das Menü wieder aktiviert werden).
     en: When placing or using copy & paste, the element is placed on a different story or the story display itself is incorrect; the corresponding message can be hidden using the checkbox (which can be reactivated via a menu command).
+    fr: "Lors du placement ou d'un copier-coller, l'élément a été placé sur un autre étage, ou son affichage par étage ne convient pas ; le message d'avertissement correspondant peut avoir été masqué via sa case à cocher (réactivable par une commande de menu)."
 
 - id: zero-height-wall
   elements: wall
@@ -358,9 +419,11 @@
   title:
     de: Nullhöhe
     en: Zero height
+    fr: "Hauteur nulle"
   comment:
     de: Wand hat eine Nullhöhe. Erkennbar daran, dass im 2D Verschneidungen nicht mehr korrekt funktionieren.
     en: Wall has a height of zero. Discernible by the fact that in the plan intersections do not seem to work any longer.
+    fr: "Le mur a une hauteur nulle. On le remarque au fait qu'en 2D, les intersections ne fonctionnent plus correctement."
 
 - id: zero-height-host
   elements: [window, door]
@@ -369,9 +432,11 @@
   title:
     de: Nullhöhe des Hosts
     en: Host has zero height
+    fr: "Hôte de hauteur nulle"
   comment:
     de: Die Wand, in der das Fenster / die Tür sitzt, hat eine Nullhöhe.
     en: The wall which hosts the Window / Door has zero as its height.
+    fr: "Le mur dans lequel se trouve la fenêtre/porte a une hauteur nulle."
 
 - id: duplicated
   elements: wall
@@ -380,9 +445,11 @@
   title:
     de: Element doppelt vorhanden
     en: Element duplicated in place
+    fr: "Élément en double"
   comment:
     de: Die Wand ist an Ort und Stelle doppelt vorhanden (vollständig identisch). Dadurch löschen sich die beiden Elemente gegenseitig aus.
     en: The Wall is duplicated in place (completely identical). They will intersect and cancel out each other.
+    fr: "Le mur existe en double au même endroit (strictement identique). Les deux éléments s'annulent alors mutuellement."
 
 - id: drawing-not-updated
   elements: "*"
@@ -391,9 +458,11 @@
   title:
     de: Ausschnitt/Verknüpfung nicht aktualisiert
     en: Drawing not updated
+    fr: "Dessin non mis à jour"
   comment:
     de: Der Ausschnitt ist nicht aktualisiert. Prüfen, ob in den Zeichnungseinstellungen der Updatemodus auf manuell eingestell ist.
     en: Check the placed drawing settings if the update mode is set to manual.
+    fr: "Le dessin n'est pas à jour. Vérifier dans les paramètres du dessin si le mode de mise à jour est réglé sur manuel."
 
 - id: glob-context
   elements: "object"
@@ -402,9 +471,11 @@
   title:
     de: Objekt reagiert auf Kontext
     en: Object reacts to context
+    fr: "L'objet réagit au contexte"
   comment:
     de: "GDL-Objekte können auf ihren Ausführungskontext reagieren, indem z.B. eine andere Geometrie verwendet wird, wenn das Objekt Teil einer Solid-Element-Operation ist. Für GDL-Tüftler: Früher `GLOB_CONTEXT`, jetzt aufgesplittet in `GLOB_VIEW_TYPE` / `GLOB_FEEDBACK_MODE` / `GLOB_SEO_TOOL_MODE`"
     en: GDL objects can react to their context, e.g. use a different geometry when they are part of a SEO action.
+    fr: "Les objets GDL peuvent réagir à leur contexte d'exécution, p. ex. en utilisant une autre géométrie lorsque l'objet participe aux Opérations éléments solides. Pour les bricoleurs GDL : anciennement `GLOB_CONTEXT`, désormais réparti entre `GLOB_VIEW_TYPE` / `GLOB_FEEDBACK_MODE` / `GLOB_SEO_TOOL_MODE`."
 
 - id: graphic-override
   elements: "*"
@@ -413,9 +484,11 @@
   title:
     de: Grafische Überschreibungsregel
     en: Graphic Override
+    fr: "Substitution graphique"
   comment:
     de: Grafische Überschreibungs-Regeln prüfen (z.B. transparent / weiß / kein Stift).
     en: Check graphic override rules (e.g. transparent / white / no pen).
+    fr: "Vérifier les règles de substitution graphique (p. ex. transparent / blanc / pas de stylo)."
 
 - id: intersection-bmat
   elements: ["wall", "beam", "column", "slab"]
@@ -424,9 +497,11 @@
   title:
     de: Baustoff-basierte Verschneidung
     en: Intersection based on Building Material
+    fr: "Intersection selon le matériau de construction"
   comment:
     de: Das Element ist komplett durch ein anderes mit stärkerem Baustoff beschnitten (auch ausgeblendete Ebenen oder aus anderen Etagen hereinragend möglich).
     en: The element is completely cut away by another element with a stronger Building Material.
+    fr: "L'élément est entièrement découpé par un autre élément dont le matériau de construction est prioritaire (y compris depuis des calques masqués ou en débordant d'autres étages)."
   
 - id: seo
   elements: ["*", "!fill", "!marker-change", "!marker-wido"]
@@ -435,9 +510,11 @@
   title:
     de: Element durch SEO beschnitten
     en: Element cut with SEO
+    fr: "Élément découpé par les Opérations éléments solides"
   comment:
     de: Durch eine Solid Element Operation wurde das das Element vollständig weggeschnitten.
     en: A Solid Element Operation led to complete disappereance in 3D.
+    fr: "Les Opérations éléments solides ont entièrement découpé l'élément."
 
 - id: linked-labels
   elements: label
@@ -446,9 +523,11 @@
   title:
     de: 'Verbundene Etiketten "erben" die Sichtbarkeit des verknüpften Elements'
     en: Linked Labels inherit visibility of labeled element
+    fr: "Les étiquettes associées « héritent » de la visibilité de l'élément étiqueté"
   comment:
     de: 'Bei verlinkten Etiketten gibt es in den Etiketteneinstellungen ganz unten die Checkbox "Mit assoziiertem Element verbergen". Zusätzlich zu den Sichtbarkeitsgründen des Etiketts selbst kann also durch das verlinkte Element eine Ausblendung stattfinden.'
     en: The option "hide with associated element" (activated by default) at the bottom of the Label settings dialog will make the visibility dependent on the labeled element.
+    fr: "Pour les étiquettes associées, la case « Masquer avec l'élément associé » se trouve tout en bas des paramètres d'étiquette (activée par défaut). En plus des raisons propres à l'étiquette, celle-ci peut donc être masquée à cause de l'élément associé."
   
 - id: object-sett-2d-3d
   elements: object
@@ -457,9 +536,11 @@
   title:
     de: Darstellung im 2D/3D unterschiedlich
     en: Different Display in 2D vs 3D
+    fr: "Affichage différent en 2D et en 3D"
   comment:
     de: 'Objekte können unterschiedliche Einstellungen je nach Sicht aufweisen.'
     en: "Objects can have different settings depending on the view."
+    fr: "Les objets peuvent avoir des réglages différents selon la vue."
 
 - id: wido-2d-projection
   elements: [window, door]
@@ -468,9 +549,11 @@
   title:
     de: "Grundriss projiziert/symbolisch <-> CP Ebene"
     en: Floor plan projection
+    fr: "Projection en plan (projeté/symbolique) et plan de coupe"
   comment:
     de: 'Fenster oder Tür sind auf "Projiziert" / "Projiziert mit Untersicht" eingestellt und die aktuelle Schnittebene schneidet das Element nicht.'
     en: 'The floor plan projection of the Window/Door is set to "Projected" or "Projected with overhead" and the FPCP does not cut the Window/Door.'
+    fr: "La fenêtre ou la porte est réglée sur « Projeté » ou « Projeté avec partie supérieure » et le plan de coupe actuel ne coupe pas l'élément."
 
 - id: morph-proj
   elements: morph
@@ -479,9 +562,11 @@
   title:
     de: Morph-Projektion aus anderem Geschoss
     en: Morph projection from another story
+    fr: "Projection d'un morph depuis un autre étage"
   comment:
     de: 'Die Projektion von Morphs aus anderen Geschossen verhält sich trotz gleicher Einstellungen anders als bei anderen Elementen. Der Trick ist, die generelle Anzeige von Morphs erst einmal auf "alle Geschosse" statt "alle relevante Geschosse" umzustellen, und über den Grundrissbereich die Darstellung zu gewährleisten.'
     en: 'Projected morphs situated at a different story are behaving differently than other elements. Try to set the floor plan display to "all stories" instead of "all relevant stories". Then use the FPCP to ensure a consistent display.'
+    fr: "La projection de morphs situés sur d'autres étages se comporte différemment de celle des autres éléments, malgré des réglages identiques. L'astuce : régler d'abord l'affichage général des morphs sur « Tous les étages » au lieu de « Tous les étages appropriés », puis assurer l'affichage via le plan de coupe du plan d'étage."
 
 - id: mesh-geom-bug
   elements: mesh
@@ -490,9 +575,11 @@
   title:
     de: Freiflächengeometrie verstümmelt
     en: Mesh geometry broken
+    fr: "Géométrie du maillage défectueuse"
   comment:
     de: 'Bestimmte Geometrien, wie vor allem spitze Winkel die durch konkave Ausrundungen entstehen, können nicht fehlerfrei dargestellt werden. Betroffene Freiflächen sind erst gar nicht sichtbar. Über den Befehl "Splitten" kann man versuchen, Teilflächen zu isolieren.'
     en: 'In certain circumstances the geometry of the Mesh is not valid. Use the "split" command to identify the region.'
+    fr: "Certaines géométries, notamment les angles aigus issus d'arrondis concaves, ne peuvent pas être représentées correctement. Les maillages concernés ne s'affichent alors pas du tout. La commande « Diviser » permet d'essayer d'isoler les zones en cause."
   link: https://support.graphisoft.com/hc/de/articles/26064334929553-Freifl%C3%A4che-im-3D-nicht-sichtbar
     
 - id: mesh-no-volume
@@ -502,9 +589,11 @@
   title:
     de: Freifläche ohne Volumen
     en: Mesh has no volume
+    fr: "Maillage sans volume"
   comment:
     de: 'Die Freifläche ist im nicht im Modus "Massivkörper" erstellt worden, somit ist im 3D kein Volumenkörper zu sehen. Elemente ohne Volumen können auch auf SEO nicht reagieren. Ändere die Struktur, um ein vollständiges 3D-Modell zusehen.'
     en: 'The Mesh is not a solid body resulting in only the top surface or skirts being shown. Change the structure to solid.'
+    fr: "Le maillage n'a pas été créé en mode « Corps solide » : aucun volume n'est visible en 3D, seulement la surface supérieure ou les bords. Les éléments sans volume ne réagissent pas non plus aux Opérations éléments solides. Changer la structure en « Corps solide » pour obtenir un modèle 3D complet."
   
 - id: walls-story-custom
   elements: [wall]
@@ -513,6 +602,8 @@
   title:
     de: Auf keinem Geschoss sichtbar durch individuelle Darstellung
     en: Shown on no Story because of Custom Settings
+    fr: "Visible sur aucun étage à cause de l'affichage personnalisé"
   comment:
     de: 'Unter "Geschossdarstellung" > "Auf Geschoss zeigen" ist "individuell" ausgewählt. In dem Subdialog ist keine Darstellung (darüber/Ursprung/darunter) angehakt, somit wird die Wnad nirgends angezeigt. (Seit AC 30 möglich – u.U. sind migrierte Dateien betroffen. Bei anderen Elementen kann nur die Schraffur ausgeblendet werden, der Umriss ist im Ursprungsgeschoss immer sichtbar.)'
     en: 'At "Floor Plan Display" the "Show on Stories" setting can be set to "Custom". In that subdialog it is possible to uncheck all options (above/home story/below), resulting in the Wall being shown nowhere. (Since AC 30 – migrated files might show this. For other elements this option is not possible; only the fill can be hidden but the outline will always show in the home story.)'
+    fr: "Sous « Affichage en plan » > « Afficher sur étages », l'option « Personnalisé » est sélectionnée et, dans le sous-dialogue, aucun affichage (au-dessus/étage d'origine/en dessous) n'est coché : le mur n'est donc affiché nulle part. (Possible depuis AC 30 – des fichiers migrés peuvent être concernés. Pour les autres éléments, seule la hachure peut être masquée ; le contour reste toujours visible sur l'étage d'origine.)"

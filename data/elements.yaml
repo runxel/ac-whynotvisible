@@ -4,61 +4,61 @@
 #   label : display name, inline translation
 - id: wall
   icon: wall.svg
-  label: { de: Wand, en: Wall }
+  label: { de: Wand, en: Wall, fr: "Mur" }
 - id: column
   icon: column.svg
-  label: { de: Stütze, en: Column }
+  label: { de: Stütze, en: Column, fr: "Poteau" }
 - id: beam
   icon: beam.svg
-  label: { de: Träger, en: Beam }
+  label: { de: Träger, en: Beam, fr: "Poutre" }
 - id: slab
   icon: slab.svg
-  label: { de: Decke, en: Slab }
+  label: { de: Decke, en: Slab, fr: "Dalle" }
 - id: roof
   icon: roof.svg
-  label: { de: Dach, en: Roof }
+  label: { de: Dach, en: Roof, fr: "Toit" }
 - id: shell
   icon: shell.svg
-  label: { de: Schale, en: Shell }
+  label: { de: Schale, en: Shell, fr: "Coque" }
 - id: morph
   icon: morph.svg
-  label: { de: Morph, en: Morph }
+  label: { de: Morph, en: Morph, fr: "Morph" }
 - id: mesh
   icon: mesh.svg
-  label: { de: Freifläche, en: Mesh }
+  label: { de: Freifläche, en: Mesh, fr: "Maillage" }
 - id: object
   icon: object.svg
-  label: { de: Objekt, en: Object }
+  label: { de: Objekt, en: Object, fr: "Objet" }
 - id: window
   icon: window.svg
-  label: { de: Fenster, en: Window }
+  label: { de: Fenster, en: Window, fr: "Fenêtre" }
 - id: door
   icon: door.svg
-  label: { de: Tür, en: Door }
+  label: { de: Tür, en: Door, fr: "Porte" }
 - id: opening
   icon: opening.svg
-  label: { de: Öffnung, en: Opening }
+  label: { de: Öffnung, en: Opening, fr: "Ouverture" }
 - id: stair
   icon: stair.svg
-  label: { de: Treppen, en: Stair }
+  label: { de: Treppen, en: Stair, fr: "Escalier" }
 - id: railing
   icon: railing.svg
-  label: { de: Geländer, en: Railing }
+  label: { de: Geländer, en: Railing, fr: "Garde-corps" }
 - id: cw
   icon: cw.svg
-  label: { de: Fassade, en: Curtain Wall }
+  label: { de: Fassade, en: Curtain Wall, fr: "Mur-rideau" }
 - id: fill
   icon: fill.svg
-  label: { de: Schraffur, en: Fill }
+  label: { de: Schraffur, en: Fill, fr: "Hachure" }
 - id: label
   icon: label.svg
-  label: { de: Etikett, en: Label }
+  label: { de: Etikett, en: Label, fr: "Étiquette" }
 - id: dim
   icon: dim.svg
-  label: { de: Bemaßung, en: Dimension }
+  label: { de: Bemaßung, en: Dimension, fr: "Cotation" }
 - id: marker-wido
   icon: marker-wido.svg
-  label: { de: Fenster-/Tür-Marker, en: Window/Door Marker }
+  label: { de: Fenster-/Tür-Marker, en: Window/Door Marker, fr: "Marque de porte/fenêtre" }
 - id: marker-change
   icon: marker-change.svg
-  label: { de: Änderungsmarker, en: Change Marker }
+  label: { de: Änderungsmarker, en: Change Marker, fr: "Marque de changement" }

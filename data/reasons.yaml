@@ -331,7 +331,7 @@
     fr: "Marques de changement des éditions précédentes"
   comment:
     de: Bei der Ausgabenerstellung steuert eine Checkbox, was mit den Änderungswolken der vergangenen Ausgabe geschehen soll.
-    en: Use the checkbox when generating a new transmittal to determine the 
+    en: Use the checkbox when generating a new transmittal to determine the state of past change marker clouds.
     fr: "Lors de la création d'une édition, une case à cocher détermine ce qu'il advient des marques de changement de l'édition précédente."
 
 - id: teamwork
@@ -378,7 +378,7 @@
   views: [elevation, section]
   rating: 3
   title:
-    de: Schnittiefe oder -höhe
+    de: Schnitttiefe oder -höhe
     en: Section depth/-height
     fr: "Profondeur ou hauteur de coupe"
   comment:
@@ -460,7 +460,7 @@
     en: Drawing not updated
     fr: "Dessin non mis à jour"
   comment:
-    de: Der Ausschnitt ist nicht aktualisiert. Prüfen, ob in den Zeichnungseinstellungen der Updatemodus auf manuell eingestell ist.
+    de: Der Ausschnitt ist nicht aktualisiert. Prüfen, ob in den Zeichnungseinstellungen der Updatemodus auf manuell eingestellt ist.
     en: Check the placed drawing settings if the update mode is set to manual.
     fr: "Le dessin n'est pas à jour. Vérifier dans les paramètres du dessin si le mode de mise à jour est réglé sur manuel."
 
@@ -513,7 +513,7 @@
     fr: "Élément découpé par les Opérations éléments solides"
   comment:
     de: Durch eine Solid Element Operation wurde das das Element vollständig weggeschnitten.
-    en: A Solid Element Operation led to complete disappereance in 3D.
+    en: A Solid Element Operation led to complete disappearance in 3D.
     fr: "Les Opérations éléments solides ont entièrement découpé l'élément."
 
 - id: linked-labels
@@ -604,6 +604,6 @@
     en: Shown on no Story because of Custom Settings
     fr: "Visible sur aucun étage à cause de l'affichage personnalisé"
   comment:
-    de: 'Unter "Geschossdarstellung" > "Auf Geschoss zeigen" ist "individuell" ausgewählt. In dem Subdialog ist keine Darstellung (darüber/Ursprung/darunter) angehakt, somit wird die Wnad nirgends angezeigt. (Seit AC 30 möglich – u.U. sind migrierte Dateien betroffen. Bei anderen Elementen kann nur die Schraffur ausgeblendet werden, der Umriss ist im Ursprungsgeschoss immer sichtbar.)'
+    de: 'Unter "Geschossdarstellung" > "Auf Geschoss zeigen" ist "individuell" ausgewählt. In dem Subdialog ist keine Darstellung (darüber/Ursprung/darunter) angehakt, somit wird die Wand nirgends angezeigt. (Seit AC 30 möglich – u.U. sind migrierte Dateien betroffen. Bei anderen Elementen kann nur die Schraffur ausgeblendet werden, der Umriss ist im Ursprungsgeschoss immer sichtbar.)'
     en: 'At "Floor Plan Display" the "Show on Stories" setting can be set to "Custom". In that subdialog it is possible to uncheck all options (above/home story/below), resulting in the Wall being shown nowhere. (Since AC 30 – migrated files might show this. For other elements this option is not possible; only the fill can be hidden but the outline will always show in the home story.)'
     fr: "Sous « Affichage en plan » > « Afficher sur étages », l'option « Personnalisé » est sélectionnée et, dans le sous-dialogue, aucun affichage (au-dessus/étage d'origine/en dessous) n'est coché : le mur n'est donc affiché nulle part. (Possible depuis AC 30 – des fichiers migrés peuvent être concernés. Pour les autres éléments, seule la hachure peut être masquée ; le contour reste toujours visible sur l'étage d'origine.)"

@@ -141,6 +141,21 @@ function renderResults(): void {
 
     body.append(title, comment);
     li.append(checkbox, body);
+
+    // Bewusst ohne de-Fallback: ein deutscher Hilfelink zu einem englischen Text wäre irreführend.
+    const href = r.link?.[lang]?.trim();
+    if (href) {
+      const a = document.createElement('a');
+      a.className = 'reason-link';
+      a.href = href;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.title = t(ui.link_label, lang);
+      a.setAttribute('aria-label', a.title);
+      a.innerHTML =
+        '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></svg>';
+      li.append(a);
+    }
     ul.append(li);
   }
 

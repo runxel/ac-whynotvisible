@@ -31,6 +31,7 @@ no_results:
   en: "No known causes for this combination."
   fr: "Aucune cause connue pour cette combinaison."
 toggle_aria: { de: "Liste öffnen", en: "Open list", fr: "Ouvrir la liste" }
+link_label: { de: "Mehr dazu in der Hilfe (öffnet in neuem Tab)", en: "More in the help (opens in a new tab)", fr: "Plus d'infos dans l'aide (s'ouvre dans un nouvel onglet)" }
 madeby:
   de: "Erstellt von Lucas Becker."
   en: "Made by Lucas Becker."

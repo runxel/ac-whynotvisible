@@ -26,4 +26,6 @@ export interface Reason {
   rating: number;
   title: I18nText;
   comment: I18nText;
+  /** Optionaler Hilfe-Link je Sprache. Kein de-Fallback: fehlt die Sprache, gibt es keinen Button. */
+  link?: Partial<Record<Lang, string>>;
 }

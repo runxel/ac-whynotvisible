@@ -319,7 +319,9 @@
     en: 'Interior Elevations have an ominous checkbox called "Add Bounded Areas" (only available before placing). When active walls are hidden. It is not entirely clear on what basis.'
     fr: "Les élévations intérieures ont dans leur dialogue de paramètres une fonction particulière au nom peu parlant : « Ajouter surfaces délimitées » (disponible uniquement avant le placement). Lorsqu'elle est active, certains murs sont masqués, de façon parfois erratique."
   link:
-    https://help.graphisoft.com/AC/29/GER/index.htm?rhcsh=1&rhnewwnd=0#t=_AC29_Help%2F150_UserInterfaceToolSettings%2F150_UserInterfaceToolSettings-34.htm#CSH_2208
+    de: https://help.graphisoft.com/AC/29/GER/index.htm?rhcsh=1&rhnewwnd=0#t=_AC29_Help%2F150_UserInterfaceToolSettings%2F150_UserInterfaceToolSettings-34.htm#CSH_2208
+    en: https://help.graphisoft.com/AC/29/INT/index.htm?rhcsh=1&rhnewwnd=0#t=_AC29_Help%2F150_UserInterfaceToolSettings%2F150_UserInterfaceToolSettings-34.htm#CSH_2208
+    fr: https://help.graphisoft.com/AC/29/FRA/index.htm?rhcsh=1&rhnewwnd=0#t=_AC29_Help%2F150_UserInterfaceToolSettings%2F150_UserInterfaceToolSettings-34.htm#CSH_2208
 
 - id: changemarker
   elements: marker-change
@@ -580,7 +582,8 @@
     de: 'Bestimmte Geometrien, wie vor allem spitze Winkel die durch konkave Ausrundungen entstehen, können nicht fehlerfrei dargestellt werden. Betroffene Freiflächen sind erst gar nicht sichtbar. Über den Befehl "Splitten" kann man versuchen, Teilflächen zu isolieren.'
     en: 'In certain circumstances the geometry of the Mesh is not valid. Use the "split" command to identify the region.'
     fr: "Certaines géométries, notamment les angles aigus issus d'arrondis concaves, ne peuvent pas être représentées correctement. Les maillages concernés ne s'affichent alors pas du tout. La commande « Diviser » permet d'essayer d'isoler les zones en cause."
-  link: https://support.graphisoft.com/hc/de/articles/26064334929553-Freifl%C3%A4che-im-3D-nicht-sichtbar
+  link: 
+    de: https://support.graphisoft.com/hc/de/articles/26064334929553-Freifl%C3%A4che-im-3D-nicht-sichtbar
     
 - id: mesh-no-volume
   elements: mesh
